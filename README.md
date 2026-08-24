@@ -1,16 +1,17 @@
-## Hi there 👋
+# Hi, I'm Christian 👋
 
-<!--
-**Chermans1/Chermans1** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+ADHD-fuelled developer & maker from Bergen, Norway. I build local-first tools, retro-tech mods and focus apps - and I like it when you can see the craft in the result.
 
-Here are some ideas to get you started:
+**Currently:** studying fullstack development at [Kodehode](https://kodehode.no), building the foundations under skills I taught myself first.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Things I've built
+
+- 🌐 [christianhermansen.no](https://christianhermansen.no) - my site, handwritten HTML/CSS/JS, no frameworks, no cookies - just anonymous visit counts
+- 🎵 [Turntable](https://musikk.christianhermansen.no) - music player that changes format with your screen: vinyl on desktop, cassette deck on tablet, CD on mobile ([repo](https://github.com/Chermans1/turntable-web))
+- 📱 Fanatastisk - festival app, live on the [App Store](https://apps.apple.com/no/app/fanatastisk/id6787214002)
+- 🗺️ [Bransjekart](https://bransjekart.christianhermansen.no) - map of developer communities across Norway ([repo](https://github.com/Chermans1/bransjekart))
+- 📚 [Kodehode projects](https://chermans1.github.io/kodehode/) - coursework, in the order it was made ([repo](https://github.com/Chermans1/kodehode))
+
+## Elsewhere
+
+[christianhermansen.no](https://christianhermansen.no) · [App Store](https://apps.apple.com/no/app/fanatastisk/id6787214002)
