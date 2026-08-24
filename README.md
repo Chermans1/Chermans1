@@ -1,6 +1,6 @@
 # Hi, I'm Christian 👋
 
-ADHD-fuelled developer & maker from Bergen, Norway. I build local-first tools, retro-tech mods and focus apps - and I like it when you can see the craft in the result.
+ADHD-fuelled developer & maker from Bergen, Norway. I build apps, websites and playful interfaces with a retro soul - and I like it when you can see the craft in the result.
 
 **Currently:** studying fullstack development at [Kodehode](https://kodehode.no), building the foundations under skills I taught myself first.
 
