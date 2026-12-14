@@ -8,7 +8,7 @@
 
 | | Norsk | English |
 |---|---|---|
-| [christianhermansen.no](https://christianhermansen.no) ([repo](https://github.com/Chermans1/christianhermansen.no)) | Nettsiden min. Håndskrevet HTML, CSS og JavaScript, uten rammeverk og uten informasjonskapsler. | My website. Hand-written HTML, CSS and JavaScript, no frameworks, no cookies. |
+| [christianhermansen.no](https://christianhermansen.no) | Nettsiden min. Statisk side i HTML, CSS og JavaScript, med Three.js for 3D-effektene. Ligger på Vercel. | My website. Static site in HTML, CSS and JavaScript, with Three.js for the 3D effects. Hosted on Vercel. |
 | [Bransjekart Norge](https://bransjekart.christianhermansen.no) ([repo](https://github.com/Chermans1/bransjekart)) | Et åpent kart over tech- og utviklingsselskaper i Norge. Gratis, uten annonser. | An open map of tech and software companies in Norway. Free, no ads. |
 | [Turntable](https://musikk.christianhermansen.no) ([repo](https://github.com/Chermans1/turntable-web)) | Musikkspiller som bytter format med skjermen: vinyl, kassett eller CD. | A music player that changes format with your screen: vinyl, cassette or CD. |
 | [Fanatastisk](https://apps.apple.com/no/app/fanatastisk/id6787214002) | Festivalapp for iPhone, ute i App Store. | Festival app for iPhone, live on the App Store. |
